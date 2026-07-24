@@ -1,0 +1,27 @@
+html{
+    background-color: #F8FAFC;
+    font-family: poppoins;
+}
+h1{
+    font-size: 32px;
+    font-weight: bold;
+}
+span{color: #2563EB;}
+.header{
+    border-color: #CBD5E1;
+}
+.heroSection{
+    background-color: #EFF6FF;
+}
+h2{
+    font-size: 56px;
+}
+.heroSubHeading{
+    font-size: 22px;
+}
+li{
+    font-size: 22px;
+}
+h3{
+    font-size: 25px;
+}
